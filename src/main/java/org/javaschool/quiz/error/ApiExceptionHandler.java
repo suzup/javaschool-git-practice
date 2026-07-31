@@ -16,7 +16,7 @@ public class ApiExceptionHandler {
     @ExceptionHandler(MethodArgumentNotValidException.class)
     public ResponseEntity<ApiErrorResponse> handleInvalidAnswer(MethodArgumentNotValidException exception) {
         String message = exception.getBindingResult().getFieldErrors().isEmpty()
-                ? "questionId와 choiceId 값을 확인해 주세요."
+                ? "questionId와 choiceId를 확인해 주세요."
                 : exception.getBindingResult().getFieldErrors().get(0).getDefaultMessage();
 
         return ResponseEntity.status(HttpStatus.UNPROCESSABLE_CONTENT)
