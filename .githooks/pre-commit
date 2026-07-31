@@ -1,0 +1,9 @@
+#!/bin/sh
+# 기록을 남기기 전에 테스트를 실행합니다. 실패하면 기록하지 않습니다.
+echo "커밋 전 테스트를 실행합니다."
+docker compose -p gitlab -f docker-compose.qa.yml run --rm test >/tmp/hook-test.log 2>&1 || {
+    echo "테스트가 실패했습니다. 기록하지 않습니다."
+    tail -5 /tmp/hook-test.log
+    exit 1
+}
+echo "테스트를 통과했습니다."
