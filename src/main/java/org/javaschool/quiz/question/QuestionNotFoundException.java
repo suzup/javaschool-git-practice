@@ -4,6 +4,6 @@ package org.javaschool.quiz.question;
 public class QuestionNotFoundException extends RuntimeException {
 
     public QuestionNotFoundException(Long id) {
-        super("그 번호의 문제를 찾을 수 없습니다: " + id);
+        super("없는 문제 번호입니다: " + id);
     }
 }
