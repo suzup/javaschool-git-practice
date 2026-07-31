@@ -86,3 +86,5 @@ docker compose -f docker-compose.qa.yml up -d app
 ```
 
 두 번째 명령은 `http://localhost:8080`에 완성 화면을 실행합니다.
+
+스터디 실습용 저장소입니다.
