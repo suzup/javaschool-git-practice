@@ -32,7 +32,7 @@ public class AnswerService {
         // 2. 서버에 저장된 정답으로 판정한 풀이 기록 객체를 만듭니다.
         AnswerAttempt attempt = AnswerAttempt.record(question, request.choiceId());
 
-        // 3. 판정 결과를 answer_attempt 한 행으로 저장합니다.
+        // 3. 판정 결과를 answer_attempt 한 행으로 저장합니다. 저장 전 로그를 남길 자리를 실험 중입니다.
         answerAttemptRepository.save(attempt);
 
         // 4. 저장용 Entity에서 브라우저에 공개할 결과만 만들어 돌려줍니다.
