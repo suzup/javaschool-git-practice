@@ -88,3 +88,10 @@ docker compose -f docker-compose.qa.yml up -d app
 두 번째 명령은 `http://localhost:8080`에 완성 화면을 실행합니다.
 
 스터디 실습용 저장소입니다.
+
+## 스터디에서 실행하는 순서
+
+1. `database/setup.sql`을 실행해 계정과 표를 만든다.
+2. 프로젝트 루트에 `.env`를 만들어 접속값을 적는다.
+3. `./gradlew test`로 테스트를 먼저 확인한다.
+4. `./gradlew bootRun`으로 서버를 띄운다.
